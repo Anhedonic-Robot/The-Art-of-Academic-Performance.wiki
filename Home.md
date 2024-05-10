@@ -65,3 +65,7 @@ A typical week will look like:
 #### What Makes for Great Documentation?
 
 Documentation should follow the recommendations laid out in [this page. ](https://en.wikipedia.org/wiki/Documentation)
+
+#### How Should We Design Our Publisher's Mark? 
+
+Consider the [following page.](https://simple.wikipedia.org/wiki/Publishing_mark)
