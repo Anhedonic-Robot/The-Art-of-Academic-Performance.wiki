@@ -8,14 +8,26 @@ I have chosen to create this project because I have a massive crush on a particu
 
 This project must be readable by a high school student. It must fit the length requirements of a typical self help book, aiming for at least forty thousand words. All advice given must be proven to benefit the readers life, with the given methods efficacy being backed up by an open access, peer reviewed study. This book must not exceed one hundred pages of letter size paper, to ensure that it may be printed by anyone and fit into a report cover. If we have too much content in the book, we must omit the least effective advice. 
 
-* What is the scope of this project?
-* What design is optimal for this project?
-* How do we implement this project in the most effective way possible?
-* How do we most effectively revise and update this project?
-* How do we ensure the best possible quality for this project?
-* What metrics should we strive to optimize? 
-* When does this book need to be finished?
-* What makes an optimal git directory structure?
-* How do we choose the best license?
-* How do we make a great ReadMe?
-* How do we write a good build script?
+### How Will We Design This Book?
+
+This book, since it is a book, will be typeset using latex, initially using the A5 paper size until we're up to a hundred pages. Once we exceed this limit, we must use letter paper size. The book will contain as many standard sections as possible. See [this page on book design](https://en.wikipedia.org/wiki/Book_design) for more details. 
+
+### When Should We Finish This Book?
+
+### How Do We Ensure The Best Possible Quality of Our Work?
+
+This is a complex question that needs to be broken down into smaller parts.
+
+#### How Can We Keep Up, Ensuring Our Continuous Growth? 
+
+#### What Metrics Should We strive to Keep Track Of?
+
+#### What Directory Structure Should We Implement?
+
+#### How Can We Choose the Best Possible Copyright License? 
+
+#### What Makes a Great ReadMe File? 
+
+#### What Makes a Great Build Script? 
+
+#### What Makes for Great Documentation?
