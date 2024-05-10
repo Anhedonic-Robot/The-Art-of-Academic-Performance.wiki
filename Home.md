@@ -30,6 +30,15 @@ As few as possible. We must keep track of word count, readability score, paper s
 
 #### What Directory Structure Should We Implement?
 
+In this case, it doesn't matter too much. There's no reason not to use the following structure. It defines a build directory which'll contain our build script output. A source directory, you know what for. Our actual build script, our readme, our copyright license and our gitignore, to ensure we aren't tracking the contents of Build/.
+
+* Build/
+* Source/
+* build.sh
+* README.md
+* LICENSE
+* .gitignore
+
 #### How Can We Choose the Best Possible Copyright License? 
 
 #### What Makes a Great ReadMe File? 
