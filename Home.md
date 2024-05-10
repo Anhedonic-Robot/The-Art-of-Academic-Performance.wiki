@@ -47,4 +47,18 @@ Addressing Looking at the free cultural works definition, the Creative Commons A
 
 #### What Makes a Great Build Script? 
 
+Cross compatibility and as few dependencies as possible. 
+
 #### What Makes for Great Documentation?
+
+#### What Should Our Release Cycle Look Like? 
+
+Due to the urgent need for this guide, our release cycle will last only one week until the end of 2024. Afterwards, we'll switch to a release cycle of once a month. 
+
+A typical week will look like:
+
+* Revise our design decisions and requirements. 
+* Update our documentation. 
+* Implement as many candidate enhancements as possible.
+* Bug fixes and test corrections. 
+
