@@ -51,8 +51,6 @@ It must contain all of the relevant sections described in [this](https://en.wiki
 
 Cross compatibility and as few dependencies as possible. 
 
-#### What Makes for Great Documentation?
-
 #### What Should Our Release Cycle Look Like? 
 
 Due to the urgent need for this guide, our release cycle will last only one week until the end of 2024. Afterwards, we'll switch to a release cycle of once a month. 
@@ -64,3 +62,6 @@ A typical week will look like:
 * Implement as many candidate enhancements as possible.
 * Bug fixes and test corrections. 
 
+#### What Makes for Great Documentation?
+
+Documentation should follow the recommendations laid out in [this page. ](https://en.wikipedia.org/wiki/Documentation)
