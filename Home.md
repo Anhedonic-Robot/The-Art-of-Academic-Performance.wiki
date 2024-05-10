@@ -45,6 +45,8 @@ Addressing Looking at the free cultural works definition, the Creative Commons A
 
 #### What Makes a Great ReadMe File? 
 
+It must contain all of the relevant sections described in [this](https://en.wikipedia.org/wiki/README) article. 
+
 #### What Makes a Great Build Script? 
 
 Cross compatibility and as few dependencies as possible. 
