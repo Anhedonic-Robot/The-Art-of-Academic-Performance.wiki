@@ -14,13 +14,19 @@ This book, since it is a book, will be typeset using latex, initially using the 
 
 ### When Should We Finish This Book?
 
+Never. This book will ideally always be in development, evolving as our understanding of the human condition evolves. 
+
 ### How Do We Ensure The Best Possible Quality of Our Work?
 
 This is a complex question that needs to be broken down into smaller parts.
 
-#### How Can We Keep Up, Ensuring Our Continuous Growth? 
+#### How Can We Keep Up, Ensuring Our Continuous Growth?
+
+My plan is to take all suggested enhancements as seriously as possible. If I choose not to implement an enhancement, I must justify exactly why I wont do so. 
 
 #### What Metrics Should We strive to Keep Track Of?
+
+As few as possible. We must keep track of word count, readability score, paper size and page count. Other tests that may increase the quality of this project include testing for spelling mistakes and reference accessibility. 
 
 #### What Directory Structure Should We Implement?
 
