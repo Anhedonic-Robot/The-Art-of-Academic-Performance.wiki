@@ -41,6 +41,8 @@ In this case, it doesn't matter too much. There's no reason not to use the follo
 
 #### How Can We Choose the Best Possible Copyright License? 
 
+Addressing Looking at the free cultural works definition, the Creative Commons Attribution Share-alike International license proves to be the best choice. If things change over time, I will stick to a variant of this license for compatibility's sake. 
+
 #### What Makes a Great ReadMe File? 
 
 #### What Makes a Great Build Script? 
