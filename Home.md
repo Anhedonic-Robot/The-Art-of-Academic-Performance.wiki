@@ -42,7 +42,14 @@ The efficacy of specific directory structures continues to go untested. I will b
 
 To maximize the capability of the reader over their copy of the book. 
 
-### How To write Excellent Documentation? 
+### Documentation Best Practices
+
+* Start with the project name. 
+* Describe your project idea and requirements in as much detail as possible. 
+* Write out exactly why this project is relevant to you and to anyone else. 
+* Extract your required metrics and tests from the above description. 
+* Choose an appropriate tech stack, given our values and goals. 
+* Choose an appropriate directory structure, given your values and goals.  
 
 #### How Should We Structure Our ReadMe?
 
