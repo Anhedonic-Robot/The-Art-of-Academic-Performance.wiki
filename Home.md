@@ -1,12 +1,45 @@
-# Welcome to the The-Art-of-Academic-Performance wiki!
+# Welcome to the The Art of Academic Performance wiki!
+
+A handbook dedicated to the art of succeeding academically within Canada. Dedicated to someone close to me, this handbook is written with the hopes that those who follow it will find success in their academic pursuits. It must be at least forty thousand words but no more than about ninety thousand words. More specifically, it should not exceed one hundred letter sized pages. This ensures that it can be printed by just about anyone, and have it fit within a report cover. It must be readable by at most a grade ten student and at most a grade twelve student. All the information in the book must have provable academic efficacy. If the book gets too long, the least effective advice will be removed. All references must be open access and peer reviewed. 
 
 ### Why Are We Developing This Guide?
 
 I have chosen to create this project because I have a massive crush on a particularly spectacular individual. Beyond that however, I do wish to achieve my goals academically, but it isn't easy. I know that there are people like me out there who wish to succeed, but struggle with one aspect or another, especially when our goals require a score of an average of ninety-five percent or above across five different courses. I cannot do it all myself, which is why I require your help. 
 
-### What Are The Requirements of this Project? 
+### What Tests and Metrics Should We Employ?
 
-This project must be readable by a high school student. It must fit the length requirements of a typical self help book, aiming for at least forty thousand words. All advice given must be proven to benefit the readers life, with the given methods efficacy being backed up by an open access, peer reviewed study. This book must not exceed one hundred pages of letter size paper, to ensure that it may be printed by anyone and fit into a report cover. If we have too much content in the book, we must omit the least effective advice. 
+Best practice recommends using as few metrics as possible, with as many tests as possible. We will employ:
+
+* A word length metric
+* A page quantity metric
+* A readability metric
+* A reference accessibility test
+* A spelling and grammar test
+* An apostrophe test
+
+### Which Technology Stack Should We Employ?
+
+* A Fully Free Software GNU Linux Distribution
+* A Latex Distribution
+* An ImageMagick Distribution
+* GitHub As Our Repository Host - To Ensure Maximum Contributions
+
+### What Should Our Directory Structure Look Like? 
+
+The efficacy of specific directory structures continues to go untested. I will be using the following, as a way to keep things as simple and organized as possible. 
+
+* Build/
+* Source/
+* .gitignore
+* build.sh
+* README.md
+* LICENSE
+
+### Why Use the Creative Commons Attribution Share-Alike International Copyright License?
+
+
+
+---
 
 ### How Will We Design This Book?
 
