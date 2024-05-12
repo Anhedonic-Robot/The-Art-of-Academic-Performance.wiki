@@ -9,11 +9,12 @@ For every page of documentation, to maintain a high standard of quality, should 
 
 **If the document is the project overview page, ** create the following extra pages. 
 
-* Choose an appropriate tech stack, given our values and goals. 
+* Create a Page Outlining our Values and Goals
+* Outline our Tech Stack
   * Pick a Build System
   * Pick a Method of Developing Tests
-* Choose an appropriate directory structure, given your values and goals.
-* Choose an appropriate copyright license, given your values and goals.
-* Write out your ReadMe following best practices.
+  * Pick a Directory Structure
+* Pick a Copyright License
+* Write Our ReadMe Requirements
 
 This will ensure that our documents are specific, consistent and relevant to our goals. 
