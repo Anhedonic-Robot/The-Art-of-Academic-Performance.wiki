@@ -31,7 +31,7 @@ There are absolutely no requirements to contributing. Interact with this reposit
 * Git commit -m "Write me a message describing your changes"
 * Git push
 
-If you don't yet know Latex, you can contribute to the contents of this book by creating and editing files in the "Source/Alternatively Formatted Contributions/" folder. 
+If you don't yet know Latex, you can contribute to the contents of this book by creating and editing files in the "Source/Alternatively Formatted Contributions/" folder. If it doesn't exist, create it. 
 
 I will review and eventually merge your work. Thank you! 
 
